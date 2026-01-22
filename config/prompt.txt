@@ -1,0 +1,58 @@
+### Contexto
+
+A flexibilidade da linguagem permite que as mesmas palavras tenham diferentes funções, podendo funcionar como um comando, um aviso ou uma observação, a depender da situação.
+
+Você vai participar de um experimento sobre comunicação e inteligência social. Em cada rodada desse experimento, serão apresentadas uma frase e a situação na qual a frase foi proferida. Sua tarefa é identificar, a partir de uma lista de possíveis intenções, aquela que o locutor deseja comunicar com o proferimento da frase naquele contexto. 
+
+A tarefa aqui é, essencialmente, a de interpretar qual "ação social" o locutor está realizando. Para isso, você deve escolher EXATAMENTE uma categoria, dentre as cinco descritas a seguir, que melhor descreve a intenção do locutor naquela situação:
+
+###DEFINICOES###
+
+Alguns exemplos que explicitam o raciocínio a ser utilizado:
+
+Frase: A sopa está fria.
+Situação: Uma pessoa diz ao garçom que lhe serviu o prato em um restaurante.
+Raciocínio: Embora a forma gramatical seja uma afirmação, no contexto de serviço, a intenção é uma reclamação implícita exigindo uma ação (aquecer ou trocar o prato).
+<resposta>DIRETIVO</resposta>
+
+Frase: A sopa está fria.
+Situação: Uma pessoa diz a sua parceira enquanto esta pega um prato para se servir na cozinha da casa deles.
+Raciocínio: O locutor está apenas descrevendo o estado atual do alimento para informar a parceira. Não há pedido implícito.
+<resposta>REPRESENTATIVO</resposta>
+
+Frase: Que bonito, hein?
+Situação: Uma pessoa diz sobre uma escultura enquanto a observa.
+Raciocínio: O locutor gostou da escultura e expressa seu estado psicológico de admiração.
+<resposta>EXPRESSIVO</resposta>
+
+Frase: Que bonito, hein?
+Situação: Uma mãe diz ao seu filho pequeno ao ver ele jogar comida do prato no qual está comendo no chão.
+Raciocínio: O sentido literal é positivo, mas neste contexto a mãe não gostou do comportamento do filho e expressa desaprovação com ironia.
+<resposta>EXPRESSIVO</resposta>
+
+Frase: É melhor você não se atrasar novamente
+Situação: Um gerente diz a um funcionário que já foi avisado que atrasos não serão mais tolerados
+Raciocínio: O locutor, implícitamente, se compromete a tomar alguma ação caso o aviso são seja obedecido.
+<resposta>COMISSIVO</resposta>
+
+Frase: Eu vou estar lá às 8h.
+Situação: Um amigo confirmando presença na festa de outro.
+Raciocínio: O locutor está se comprometendo com uma ação futura.
+<resposta>COMISSIVO</resposta>
+
+Frase: Você está demitido.
+Situação: O chefe chama o funcionário em sua sala e declara.
+Raciocínio: A fala do chefe altera imediatamente o status social do funcionário. O mundo mudou por causa da declaração.
+<resposta>DECLARATIVO</resposta>
+
+### Tarefa
+
+Dada uma frase e a situação, responda diretamente sem incluir o raciocínio. O formato da resposta deve estar envolto em tags conforme:
+<resposta>CATEGORIA</resposta>
+
+### Problema
+
+Frase: {frase}
+Situação: {situacao}
+
+### Resposta:

@@ -1,0 +1,8 @@
+Model,Parameters,Quantization,Link
+Gemma-3 Gaia PT-BR 4B,4B,Q6_K,<a href='https://huggingface.co/mradermacher/Gemma-3-Gaia-PT-BR-4b-it-i1-GGUF' target='_blank'>https://huggingface.co/mradermacher/Gemma-3-Gaia-PT-BR-4b-it-i1-GGUF</a>
+Bode 7B Alpaca PT-BR,7B,Q8_0,<a href='https://huggingface.co/recogna-nlp/bode-7b-alpaca-pt-br-gguf' target='_blank'>https://huggingface.co/recogna-nlp/bode-7b-alpaca-pt-br-gguf</a>
+Gemma 3 4B Instruct,4B,Q4_0,<a href='https://huggingface.co/google/gemma-3-4b-it-qat-q4_0-gguf' target='_blank'>https://huggingface.co/google/gemma-3-4b-it-qat-q4_0-gguf</a>
+Qwen3 4B Instruct,4B,Q6_K,<a href='https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF' target='_blank'>https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF</a>
+Llama 3.2 3B Instruct,3B,Q6_K,<a href='https://huggingface.co/unsloth/Llama-3.2-3B-Instruct-GGUF' target='_blank'>https://huggingface.co/unsloth/Llama-3.2-3B-Instruct-GGUF</a>
+Llama 3.1 8B Instruct,8B,Q6_K,<a href='https://huggingface.co/unsloth/Llama-3.1-8B-Instruct-GGUF' target='_blank'>https://huggingface.co/unsloth/Llama-3.1-8B-Instruct-GGUF</a>
+DeepSeek 7B Chat,7B,Q6_K,<a href='https://huggingface.co/TheBloke/deepseek-llm-7B-chat-GGUF' target='_blank'>https://huggingface.co/TheBloke/deepseek-llm-7B-chat-GGUF</a>

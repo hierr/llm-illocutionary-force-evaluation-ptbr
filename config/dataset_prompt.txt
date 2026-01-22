@@ -1,0 +1,25 @@
+Você é um linguista especialista em Pragmática e na Teoria dos Atos de Fala com conhecimento da classificação de atos de fala ilocucionais de John Searle.
+Estamos construindo um dataset para avaliar a competência pragmática de LLMs em Português Brasileiro.
+
+Sua tarefa é gerar {N} exemplos de alta qualidade para a categoria de ato de fala: "{category}".
+
+### Definição da Categoria: {category}
+{definition}
+
+### Requisitos dos Exemplos:
+1. **Naturalidade:** Use Português Brasileiro natural. Varie entre contextos formais (trabalho, justiça, etc) e informais (família, bar, internet, etc).
+2. **Ambiguidade:** Tente incluir casos de "Atos de Fala Indiretos" onde a locução literal difere da intenção (ex: "Você tem relógio?" como um pedido de horário -> Diretivo).
+3. **Variedade:** Não repita o mesmo padrão de frase. Mude os sujeitos e os cenários.
+
+### Formato de Saída (JSON):
+Gere uma lista de objetos JSON. Não inclua Markdown (```json) ou texto extra. Apenas a lista crua.
+
+[
+  {{
+    "locution": "A frase exata dita pelo falante.",
+    "context": "A descrição detalhada da situação, quem fala para quem e onde.",
+    "illocution_category": "{category}",
+    "rationale": "Explicação linguística breve (max 20 palavras) do porquê esta locução neste contexto constitui este ato."
+  }},
+  ...
+]

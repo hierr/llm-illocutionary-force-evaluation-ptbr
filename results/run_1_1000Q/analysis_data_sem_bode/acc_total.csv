@@ -1,0 +1,7 @@
+model_label,acertos,total_perguntas
+DeepSeek-7B,520,1000
+Gaia-4B,800,1000
+Gemma3-4B,853,1000
+Llama3.1-8B,760,1000
+Llama3.2-3B,695,1000
+Qwen3-4B,815,1000

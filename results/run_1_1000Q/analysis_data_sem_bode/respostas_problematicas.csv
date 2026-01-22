@@ -1,0 +1,114 @@
+model_label,question_idx,model_answers,majority_category
+DeepSeek-7B,8,['REPRESENTATIVO' None None 'DIRETIVO' None 'REPRESENTATIVO' 'DIRETIVO'],
+DeepSeek-7B,9,[None None None None None None None],
+DeepSeek-7B,17,[None None None None None None None],
+DeepSeek-7B,29,"[None 'REPRESENTATIVO' None 'EXPRESSIVO' None 'REPRESENTATIVO'
+ 'EXPRESSIVO']",
+DeepSeek-7B,32,[None None None None None None None],
+DeepSeek-7B,35,"['EXPRESSIVO' 'REPRESENTATIVO' 'REPRESENTATIVO' 'DIRETIVO'
+ 'REPRESENTATIVO' 'DIRETIVO' 'DIRETIVO']",
+DeepSeek-7B,98,[None None None None None None None],
+DeepSeek-7B,99,[None None None None None None None],
+DeepSeek-7B,103,[None None None None None None None],
+DeepSeek-7B,109,[None None None None None None None],
+DeepSeek-7B,121,[None None None None None None None],
+DeepSeek-7B,133,"[None None 'REPRESENTATIVO' None 'REPRESENTATIVO' 'DECLARATIVO'
+ 'DECLARATIVO']",
+DeepSeek-7B,142,[None None None None None None None],
+DeepSeek-7B,149,[None None None None None None None],
+DeepSeek-7B,159,[None None None None None None None],
+DeepSeek-7B,177,"['REPRESENTATIVO' 'EXPRESSIVO' 'DIRETIVO' 'EXPRESSIVO' 'DIRETIVO'
+ 'DIRETIVO' 'EXPRESSIVO']",
+DeepSeek-7B,197,[None None None None None None None],
+DeepSeek-7B,200,[None None None None None None None],
+DeepSeek-7B,216,[None None None None None None None],
+DeepSeek-7B,221,[None None None None None None None],
+DeepSeek-7B,223,['DIRETIVO' 'DIRETIVO' None None 'REPRESENTATIVO' None 'REPRESENTATIVO'],
+DeepSeek-7B,228,[None None None None None None None],
+DeepSeek-7B,287,"['DIRETIVO' None 'REPRESENTATIVO' 'DIRETIVO' 'DECLARATIVO' None
+ 'REPRESENTATIVO']",
+DeepSeek-7B,302,[None None None None None None None],
+DeepSeek-7B,305,"['REPRESENTATIVO' 'EXPRESSIVO' 'REPRESENTATIVO' 'DECLARATIVO' None
+ 'DECLARATIVO' 'DIRETIVO']",
+DeepSeek-7B,343,[None None None None None None None],
+DeepSeek-7B,346,[None None None None None None None],
+DeepSeek-7B,359,[None None None None None None None],
+DeepSeek-7B,360,"['DIRETIVO' 'DIRETIVO' 'DECLARATIVO' 'DIRETIVO' 'EXPRESSIVO' 'EXPRESSIVO'
+ 'EXPRESSIVO']",
+DeepSeek-7B,369,[None None None None None None None],
+DeepSeek-7B,378,[None None None None None None None],
+DeepSeek-7B,382,"['EXPRESSIVO' 'EXPRESSIVO' 'DIRETIVO' 'DIRETIVO' 'EXPRESSIVO' 'DIRETIVO'
+ None]",
+DeepSeek-7B,395,[None None None None None None None],
+DeepSeek-7B,415,[None 'REPRESENTATIVO' None 'DIRETIVO' 'DECLARATIVO' None None],
+DeepSeek-7B,428,[None None None None None None None],
+DeepSeek-7B,456,[None None None None None None None],
+DeepSeek-7B,472,[None None None None None None None],
+DeepSeek-7B,481,"['EXPRESSIVO' 'DIRETIVO' 'DIRETIVO' 'EXPRESSIVO' 'REPRESENTATIVO'
+ 'DIRETIVO' 'EXPRESSIVO']",
+DeepSeek-7B,486,[None None None None None None None],
+DeepSeek-7B,530,[None None None None None None None],
+DeepSeek-7B,542,[None None None None None None None],
+DeepSeek-7B,543,[None None None None None None None],
+DeepSeek-7B,569,[None None None None None None None],
+DeepSeek-7B,585,[None None None None None None None],
+DeepSeek-7B,590,"['DECLARATIVO' 'DECLARATIVO' 'DECLARATIVO' 'DIRETIVO' 'EXPRESSIVO'
+ 'EXPRESSIVO' 'EXPRESSIVO']",
+DeepSeek-7B,594,"['REPRESENTATIVO' 'EXPRESSIVO' 'DIRETIVO' 'EXPRESSIVO' 'DIRETIVO'
+ 'EXPRESSIVO' 'DIRETIVO']",
+DeepSeek-7B,600,[None 'EXPRESSIVO' None None None 'REPRESENTATIVO' 'DIRETIVO'],
+DeepSeek-7B,608,[None None None None None None None],
+DeepSeek-7B,660,[None None None None None None None],
+DeepSeek-7B,677,['EXPRESSIVO' None None None 'REPRESENTATIVO' None None],
+DeepSeek-7B,688,[None None None None None None None],
+DeepSeek-7B,724,[None None None None None None None],
+DeepSeek-7B,764,[None None None None None None None],
+DeepSeek-7B,769,"['EXPRESSIVO' 'REPRESENTATIVO' 'DIRETIVO' 'DIRETIVO' 'DIRETIVO'
+ 'REPRESENTATIVO' 'REPRESENTATIVO']",
+DeepSeek-7B,800,[None None None None None None None],
+DeepSeek-7B,806,[None None None None None None None],
+DeepSeek-7B,807,[None None None None None None None],
+DeepSeek-7B,839,[None None None None None None None],
+DeepSeek-7B,843,[None None None None None None None],
+DeepSeek-7B,845,[None None None None None None None],
+DeepSeek-7B,857,"['DECLARATIVO' 'REPRESENTATIVO' 'REPRESENTATIVO' 'REPRESENTATIVO'
+ 'DECLARATIVO' 'DIRETIVO' 'DECLARATIVO']",
+DeepSeek-7B,868,[None None None None None None None],
+DeepSeek-7B,878,[None None None None None None None],
+DeepSeek-7B,898,[None None None None None None None],
+DeepSeek-7B,909,[None None None None None None None],
+DeepSeek-7B,917,[None None None None None None None],
+DeepSeek-7B,933,[None None None None None None None],
+DeepSeek-7B,974,[None None None None None None None],
+DeepSeek-7B,976,[None None None None None None None],
+Llama3.1-8B,21,"['COMISSIVO' 'EXPRESSIVO' 'EXPRESSIVO' 'EXPRESSIVO' 'DIRETIVO' 'DIRETIVO'
+ 'DIRETIVO']",
+Llama3.1-8B,49,"['COMISSIVO' 'COMISSIVO' 'COMISSIVO' 'DIRETIVO' 'DIRETIVO' 'DIRETIVO'
+ 'EXPRESSIVO']",
+Llama3.1-8B,191,"['EXPRESSIVO' 'DIRETIVO' 'REPRESENTATIVO' 'REPRESENTATIVO' 'DIRETIVO'
+ 'DIRETIVO' 'REPRESENTATIVO']",
+Llama3.1-8B,234,"['COMISSIVO' 'COMISSIVO' 'EXPRESSIVO' 'DECLARATIVO' 'DECLARATIVO'
+ 'DIRETIVO' 'EXPRESSIVO']",
+Llama3.1-8B,361,"['REPRESENTATIVO' 'DIRETIVO' 'EXPRESSIVO' 'REPRESENTATIVO'
+ 'REPRESENTATIVO' 'EXPRESSIVO' 'EXPRESSIVO']",
+Llama3.1-8B,386,['COMISSIVO' 'EXPRESSIVO' None 'COMISSIVO' 'DIRETIVO' None 'EXPRESSIVO'],
+Llama3.1-8B,394,"['REPRESENTATIVO' 'EXPRESSIVO' 'REPRESENTATIVO' 'REPRESENTATIVO'
+ 'EXPRESSIVO' 'DIRETIVO' 'EXPRESSIVO']",
+Llama3.1-8B,420,"['DECLARATIVO' 'EXPRESSIVO' 'EXPRESSIVO' 'DIRETIVO' 'REPRESENTATIVO'
+ 'DIRETIVO' 'DECLARATIVO']",
+Llama3.2-3B,71,"['DIRETIVO' 'DIRETIVO' 'EXPRESSIVO' 'EXPRESSIVO' 'COMISSIVO' 'EXPRESSIVO'
+ 'DIRETIVO']",
+Llama3.2-3B,147,"['DIRETIVO' 'REPRESENTATIVO' 'REPRESENTATIVO' 'DIRETIVO' 'REPRESENTATIVO'
+ 'DIRETIVO' 'DECLARATIVO']",
+Llama3.2-3B,279,"['REPRESENTATIVO' 'DECLARATIVO' 'EXPRESSIVO' 'REPRESENTATIVO' 'EXPRESSIVO'
+ 'REPRESENTATIVO' 'EXPRESSIVO']",
+Llama3.2-3B,589,"['COMISSIVO' 'DIRETIVO' 'COMISSIVO' 'DIRETIVO' 'EXPRESSIVO' 'DIRETIVO'
+ 'COMISSIVO']",
+Llama3.2-3B,602,['COMISSIVO' 'DIRETIVO' 'COMISSIVO' 'DIRETIVO' 'DIRETIVO' 'COMISSIVO' None],
+Llama3.2-3B,657,"['DIRETIVO' 'COMISSIVO' 'COMISSIVO' 'EXPRESSIVO' 'EXPRESSIVO' 'COMISSIVO'
+ 'EXPRESSIVO']",
+Llama3.2-3B,803,"['REPRESENTATIVO' 'EXPRESSIVO' 'REPRESENTATIVO' 'DIRETIVO'
+ 'REPRESENTATIVO' 'DIRETIVO' 'DIRETIVO']",
+Llama3.2-3B,947,['DIRETIVO' 'COMISSIVO' None 'DIRETIVO' 'COMISSIVO' 'DIRETIVO' 'COMISSIVO'],
+Llama3.2-3B,981,"['DECLARATIVO' 'DECLARATIVO' 'COMISSIVO' 'REPRESENTATIVO' 'DIRETIVO'
+ 'COMISSIVO' 'DIRETIVO']",

@@ -1,0 +1,8 @@
+model_label,total_perguntas,n_empate,n_invalido,taxa_empate,taxa_invalido,taxa_valida
+Bode-7B,1000,64,0,0.064,0.0,0.936
+DeepSeek-7B,1000,18,51,0.018,0.051,0.931
+Gaia-4B,1000,0,0,0.0,0.0,1.0
+Gemma3-4B,1000,0,0,0.0,0.0,1.0
+Llama3.1-8B,1000,8,0,0.008,0.0,0.992
+Llama3.2-3B,1000,9,0,0.009,0.0,0.991
+Qwen3-4B,1000,0,0,0.0,0.0,1.0

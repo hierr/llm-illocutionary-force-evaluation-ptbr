@@ -1,0 +1,19 @@
+{
+  "dataset": "data/dataset_1000Q.jsonl",
+  "prompt": "config/prompt.txt",
+  "models": [
+    "gaia",
+    "bode",
+    "gemma3",
+    "qwen3_4b",
+    "llama3-2_3b",
+    "llama3-1_8b",
+    "deepseek"
+  ],
+  "n_repeats": 7,
+  "run_id": "run_1_1000Q",
+  "run_number": 1,
+  "dataset_suffix": "1000Q",
+  "timestamp": "2026-01-04T22:03:30.691740",
+  "raw_results_dir": "results/run_1_1000Q/raw_results"
+}

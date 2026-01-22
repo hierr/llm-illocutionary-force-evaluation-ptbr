@@ -1,0 +1,66 @@
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.ilg
+*.idx
+*.ind
+*.lof
+*.log
+*.lot
+*.loa
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.nav
+*.snm
+*.vrb
+*.glg
+*.glo
+*.gls
+*.gls-*
+*.ist
+*.acn
+*.acr
+*.alg
+*.glg-*
+*.loa
+.env
+*Glossary*
+*.synctex(busy)
+*.bbl-SAVE-ERROR
+
+
+# minted cache
+_minted-*/
+*.pyg
+
+# Figures or generated outputs (remove line if you want PDFs in git)
+*.dvi
+*.ps
+
+# Editor/OS noise
+.DS_Store
+Thumbs.db
+
+# Environment files
+.venv/
+.uv-cache/
+.env
+__pycache__/
+.pytest_cache/
+*.egg-info/
+.ruff_cache
+
+
+# Assistant-oriented files
+# MEMORY.md
+# AGENTS.md
+# PLANNING.md
+
+*_RUN*
+

@@ -1,0 +1,7 @@
+model_label,media_categorias_distintas,max_categorias_distintas
+Llama3.2-3B,1.426,4
+Gemma3-4B,1.068,3
+Llama3.1-8B,1.184,4
+Qwen3-4B,1.045,3
+Gaia-4B,1.029,3
+DeepSeek-7B,1.389,4
